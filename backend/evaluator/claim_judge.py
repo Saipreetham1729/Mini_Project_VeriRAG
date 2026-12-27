@@ -336,6 +336,24 @@ class ClaimJudge:
         )
         chunk_ids = [c.chunk_id for c in ground_truth_chunks]
 
+        if probe.error and not probe.bot_response.strip():
+            return EvaluationResult(
+                test_case_id=test_case.id,
+                tier=test_case.tier,
+                question=test_case.question,
+                bot_response=probe.bot_response,
+                latency_ms=probe.latency_ms,
+                nli_score=0.0,
+                nli_label="NEUTRAL",
+                claims=[],
+                faithfulness_score=0.0,
+                is_hallucinated=False,
+                refusal_correct=False if test_case.tier == "unanswerable" else None,
+                retrieved_context_ids=chunk_ids,
+                stage_used=None,
+                error=probe.error,
+            )
+
         nli_res = await asyncio.to_thread(
             self.nli_filter.score_entailment, ground_truth_chunks, probe.bot_response
         )

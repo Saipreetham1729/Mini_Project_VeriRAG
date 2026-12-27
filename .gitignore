@@ -23,3 +23,6 @@ web/.env.local
 Thumbs.db
 .vscode/
 .idea/
+
+# Local academic paper drafts
+paper/

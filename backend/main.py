@@ -279,6 +279,12 @@ async def run_audit(req: AuditRequest) -> AuditReport:
         profile=req.target.rag_profile,
     )
 
+    if all(p.error and not p.bot_response.strip() for p in probes):
+        raise HTTPException(
+            status_code=502,
+            detail=f"Target bot failed on all {len(probes)} probes. First error: {probes[0].error}",
+        )
+
     judge = ClaimJudge(indexer=indexer)
     eval_results = await judge.evaluate_batch(
         test_cases=test_cases,

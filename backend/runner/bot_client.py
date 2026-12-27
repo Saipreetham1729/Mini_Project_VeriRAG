@@ -155,6 +155,20 @@ class BlackBoxBotClient:
                         error=None if answer.strip() else "Empty response extracted from JSON path.",
                     )
 
+                except httpx.HTTPStatusError as exc:
+                    elapsed_ms = (time.perf_counter() - start) * 1000.0
+                    body = exc.response.text[:300].strip() if exc.response is not None else ""
+                    last_error = f"{exc} | body: {body}" if body else str(exc)
+                    if attempt < self.max_retries:
+                        await asyncio.sleep(self.retry_backoff_base_sec * (2**attempt))
+                        continue
+                    return BotProbeResult(
+                        test_case_id=test_case.id,
+                        bot_response="",
+                        latency_ms=round(elapsed_ms, 2),
+                        http_status=last_status,
+                        error=last_error,
+                    )
                 except (httpx.HTTPError, ValueError) as exc:
                     elapsed_ms = (time.perf_counter() - start) * 1000.0
                     last_error = str(exc)
