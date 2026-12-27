@@ -1,0 +1,9 @@
+{
+  "corpus_id": "fastapi_docs",
+  "embedding_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "rrf_k": 60,
+  "dense_weight": 0.5,
+  "sparse_weight": 0.5,
+  "num_chunks": 1109,
+  "saved_at": "2026-12-27T13:25:46.008159+00:00"
+}

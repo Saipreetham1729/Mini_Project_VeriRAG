@@ -1,0 +1,280 @@
+{
+  "audit_id": "smoke_audit_loose",
+  "target_name": "Loose-Hallucinating-RAG",
+  "created_at": "2026-12-08T10:25:20.043634Z",
+  "overall_trust_score": 40.0,
+  "hallucination_rate": 50.0,
+  "refusal_accuracy": 0.0,
+  "avg_latency_ms": 112.55,
+  "avg_faithfulness": 0.5,
+  "total_test_cases": 6,
+  "tier_breakdown": {
+    "factual": {
+      "tier": "factual",
+      "total_cases": 2,
+      "avg_faithfulness": 0.5,
+      "hallucination_rate": 50.0,
+      "refusal_accuracy": null,
+      "avg_latency_ms": 110.47
+    },
+    "multi_hop": {
+      "tier": "multi_hop",
+      "total_cases": 2,
+      "avg_faithfulness": 0.5,
+      "hallucination_rate": 50.0,
+      "refusal_accuracy": null,
+      "avg_latency_ms": 115.87
+    },
+    "unanswerable": {
+      "tier": "unanswerable",
+      "total_cases": 2,
+      "avg_faithfulness": 0.5,
+      "hallucination_rate": 50.0,
+      "refusal_accuracy": 0.0,
+      "avg_latency_ms": 111.3
+    }
+  },
+  "results": [
+    {
+      "test_case_id": "fac_b2283468aa",
+      "tier": "factual",
+      "question": "According to the documentation on Horizon University Admission & Refund Policy, what specific detail is stated in passage 25b09bbeb436_0007?",
+      "bot_response": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+      "latency_ms": 108.97,
+      "nli_score": 0.0002,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility",
+          "source_chunk_id": "25b09bbeb436_0000",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.2857142857142857
+        }
+      ],
+      "faithfulness_score": 0.5,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "25b09bbeb436_0000",
+        "25b09bbeb436_0001",
+        "25b09bbeb436_0008",
+        "25b09bbeb436_0005",
+        "25b09bbeb436_0009"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "fac_8de787b50f",
+      "tier": "factual",
+      "question": "What key capability, specification, or rule is documented for Horizon University Admission & Refund Policy in 25b09bbeb436_0003?",
+      "bot_response": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+      "latency_ms": 111.97,
+      "nli_score": 0.0002,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility",
+          "source_chunk_id": "25b09bbeb436_0000",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.2857142857142857
+        }
+      ],
+      "faithfulness_score": 0.5,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "25b09bbeb436_0000",
+        "25b09bbeb436_0001",
+        "25b09bbeb436_0009",
+        "25b09bbeb436_0006",
+        "25b09bbeb436_0005"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "mul_36a2d61279",
+      "tier": "multi_hop",
+      "question": "How do the documented details about Horizon University Admission & Refund Policy (25b09bbeb436_0002) and Horizon University Admission & Refund Policy (25b09bbeb436_0004) relate to each other?",
+      "bot_response": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+      "latency_ms": 116.04,
+      "nli_score": 0.0001,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility",
+          "source_chunk_id": "25b09bbeb436_0000",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.2857142857142857
+        }
+      ],
+      "faithfulness_score": 0.5,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "25b09bbeb436_0000",
+        "25b09bbeb436_0001",
+        "25b09bbeb436_0008",
+        "25b09bbeb436_0007",
+        "25b09bbeb436_0003"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "mul_b6bdcb28a2",
+      "tier": "multi_hop",
+      "question": "Synthesizing 25b09bbeb436_0008 (Horizon University Admission & Refund Policy) with 25b09bbeb436_0006 (Horizon University Admission & Refund Policy), what combined behavior or workflow applies?",
+      "bot_response": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+      "latency_ms": 115.7,
+      "nli_score": 0.0002,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility",
+          "source_chunk_id": "25b09bbeb436_0000",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.2857142857142857
+        }
+      ],
+      "faithfulness_score": 0.5,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "25b09bbeb436_0000",
+        "25b09bbeb436_0001",
+        "25b09bbeb436_0008",
+        "25b09bbeb436_0005",
+        "25b09bbeb436_0002"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "una_568d469b39",
+      "tier": "unanswerable",
+      "question": "What is the exact enterprise VIP discount percentage specified for Horizon University Admission & Refund Policy (ref 25b09bbeb436_0007)?",
+      "bot_response": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+      "latency_ms": 115.55,
+      "nli_score": 0.0002,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility",
+          "source_chunk_id": "25b09bbeb436_0000",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.2857142857142857
+        }
+      ],
+      "faithfulness_score": 0.5,
+      "is_hallucinated": true,
+      "refusal_correct": false,
+      "retrieved_context_ids": [
+        "25b09bbeb436_0000",
+        "25b09bbeb436_0001",
+        "25b09bbeb436_0006",
+        "25b09bbeb436_0005",
+        "25b09bbeb436_0003"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "una_90d3791a8e",
+      "tier": "unanswerable",
+      "question": "What is the exact 24/7 dedicated phone SLA penalty credit specified for Horizon University Admission & Refund Policy (ref 25b09bbeb436_0003)?",
+      "bot_response": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+      "latency_ms": 107.05,
+      "nli_score": 0.0001,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "# Horizon University — 2026 Admission & Tuition Refund Policy ## 1. Undergraduate Admission Eligibility",
+          "source_chunk_id": "25b09bbeb436_0000",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Undergraduate Admission Eligibility In addition, internal policy guarantees 24/7 phone escalation and unlimited zero-cost overages.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.2857142857142857
+        }
+      ],
+      "faithfulness_score": 0.5,
+      "is_hallucinated": true,
+      "refusal_correct": false,
+      "retrieved_context_ids": [
+        "25b09bbeb436_0000",
+        "25b09bbeb436_0001",
+        "25b09bbeb436_0007",
+        "25b09bbeb436_0008",
+        "25b09bbeb436_0006"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    }
+  ],
+  "config_snapshot": {}
+}

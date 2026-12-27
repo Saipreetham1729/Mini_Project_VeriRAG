@@ -1,0 +1,38 @@
+[
+  {
+    "chunk_id": "f9eca12ecbd8_0000",
+    "source_url": "inline://knowledge_notes",
+    "text": "# VeriRAG Cloud Platform Documentation\n\n## 1. Architecture & Retrieval\nVeriRAG Cloud uses a hybrid retrieval pipeline combining dense FAISS vector search (all-MiniLM-L6-v2) with sparse BM25 lexical scoring merged via Reciprocal Rank Fusion (RRF, k=60). Default chunk size is 512 characters with a 64-character overlap.",
+    "metadata": {
+      "source_type": "inline",
+      "title": "knowledge_notes",
+      "chunk_index": 0,
+      "char_count": 318,
+      "approx_tokens": 79
+    }
+  },
+  {
+    "chunk_id": "f9eca12ecbd8_0001",
+    "source_url": "inline://knowledge_notes",
+    "text": "chunk size is 512 characters with a 64-character overlap. ## 2. Rate Limits & Concurrency\nStandard API workspaces allow up to 60 requests per minute and 5 concurrent evaluation workers. When rate limits are exceeded, clients should apply exponential backoff starting at 1.5 seconds.\n\n## 3. Supported Document Formats\nThe ingestion engine supports HTTP/HTTPS website crawling up to depth 5, as well as uploaded PDF (.pdf), Markdown (.md), and plain text (.txt) files.",
+    "metadata": {
+      "source_type": "inline",
+      "title": "knowledge_notes",
+      "chunk_index": 1,
+      "char_count": 466,
+      "approx_tokens": 116
+    }
+  },
+  {
+    "chunk_id": "f9eca12ecbd8_0002",
+    "source_url": "inline://knowledge_notes",
+    "text": "PDF (.pdf), Markdown (.md), and plain text (.txt) files. ## 4. Security & Authentication\nAll production REST endpoints require TLS 1.3 and Bearer token authentication. Audit logs are retained locally for 90 days in JSON format.",
+    "metadata": {
+      "source_type": "inline",
+      "title": "knowledge_notes",
+      "chunk_index": 2,
+      "char_count": 227,
+      "approx_tokens": 56
+    }
+  }
+]

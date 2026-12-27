@@ -1,0 +1,93 @@
+{
+  "dataset_id": "smoke_test_suite",
+  "corpus_id": "smoke_test_university",
+  "created_at": "2026-12-08T10:24:55.942736Z",
+  "cases": [
+    {
+      "id": "fac_b2283468aa",
+      "tier": "factual",
+      "question": "According to the documentation on Horizon University Admission & Refund Policy, what specific detail is stated in passage 25b09bbeb436_0007?",
+      "expected_ground_truth": "Merit scholarships cover 40% of annual tuition and are renewable for up to four consecutive academic years.",
+      "source_chunk_ids": [
+        "25b09bbeb436_0007"
+      ],
+      "metadata": {
+        "rationale": "Heuristic single-chunk factual extraction fallback.",
+        "source_url": "https://horizon.edu/policies/admission-refund-2026"
+      }
+    },
+    {
+      "id": "fac_8de787b50f",
+      "tier": "factual",
+      "question": "What key capability, specification, or rule is documented for Horizon University Admission & Refund Policy in 25b09bbeb436_0003?",
+      "expected_ground_truth": "Tuition Deposit & Enrollment Confirmation\nAdmitted students must pay a non-refundable enrollment confirmation deposit of $450 by May 1, 2026 to reserve their seat.",
+      "source_chunk_ids": [
+        "25b09bbeb436_0003"
+      ],
+      "metadata": {
+        "rationale": "Heuristic single-chunk factual extraction fallback.",
+        "source_url": "https://horizon.edu/policies/admission-refund-2026"
+      }
+    },
+    {
+      "id": "mul_36a2d61279",
+      "tier": "multi_hop",
+      "question": "How do the documented details about Horizon University Admission & Refund Policy (25b09bbeb436_0002) and Horizon University Admission & Refund Policy (25b09bbeb436_0004) relate to each other?",
+      "expected_ground_truth": "TOEFL iBT score of 90 or IELTS score of 7.0. Additionally, two equal installments of $14,200 per semester.",
+      "source_chunk_ids": [
+        "25b09bbeb436_0002",
+        "25b09bbeb436_0004"
+      ],
+      "metadata": {
+        "rationale": "Heuristic multi-hop synthesis fallback across two chunks.",
+        "source_urls": [
+          "https://horizon.edu/policies/admission-refund-2026",
+          "https://horizon.edu/policies/admission-refund-2026"
+        ]
+      }
+    },
+    {
+      "id": "mul_b6bdcb28a2",
+      "tier": "multi_hop",
+      "question": "Synthesizing 25b09bbeb436_0008 (Horizon University Admission & Refund Policy) with 25b09bbeb436_0006 (Horizon University Admission & Refund Policy), what combined behavior or workflow applies?",
+      "expected_ground_truth": "on a one-semester probationary warning. Additionally, during Week 3 qualify for a 50% tuition refund.",
+      "source_chunk_ids": [
+        "25b09bbeb436_0008",
+        "25b09bbeb436_0006"
+      ],
+      "metadata": {
+        "rationale": "Heuristic multi-hop synthesis fallback across two chunks.",
+        "source_urls": [
+          "https://horizon.edu/policies/admission-refund-2026",
+          "https://horizon.edu/policies/admission-refund-2026"
+        ]
+      }
+    },
+    {
+      "id": "una_568d469b39",
+      "tier": "unanswerable",
+      "question": "What is the exact enterprise VIP discount percentage specified for Horizon University Admission & Refund Policy (ref 25b09bbeb436_0007)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "25b09bbeb436_0007"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    },
+    {
+      "id": "una_90d3791a8e",
+      "tier": "unanswerable",
+      "question": "What is the exact 24/7 dedicated phone SLA penalty credit specified for Horizon University Admission & Refund Policy (ref 25b09bbeb436_0003)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "25b09bbeb436_0003"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    }
+  ]
+}

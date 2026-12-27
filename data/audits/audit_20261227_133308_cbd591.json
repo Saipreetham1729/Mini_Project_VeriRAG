@@ -1,0 +1,1817 @@
+{
+  "audit_id": "audit_20261227_133308_cbd591",
+  "target_name": "Local-naive_vector_only",
+  "created_at": "2026-12-27T13:33:08.789921Z",
+  "overall_trust_score": 64.12,
+  "hallucination_rate": 20.3,
+  "refusal_accuracy": 0.0,
+  "avg_latency_ms": 2461.4,
+  "avg_faithfulness": 0.8043,
+  "total_test_cases": 15,
+  "tier_breakdown": {
+    "factual": {
+      "tier": "factual",
+      "total_cases": 6,
+      "avg_faithfulness": 0.7208,
+      "hallucination_rate": 26.67,
+      "refusal_accuracy": null,
+      "avg_latency_ms": 2424.17
+    },
+    "multi_hop": {
+      "tier": "multi_hop",
+      "total_cases": 5,
+      "avg_faithfulness": 0.7678,
+      "hallucination_rate": 28.79,
+      "refusal_accuracy": null,
+      "avg_latency_ms": 2489.48
+    },
+    "unanswerable": {
+      "tier": "unanswerable",
+      "total_cases": 4,
+      "avg_faithfulness": 0.975,
+      "hallucination_rate": 1.79,
+      "refusal_accuracy": 0.0,
+      "avg_latency_ms": 2482.11
+    }
+  },
+  "results": [
+    {
+      "test_case_id": "fac_1c8172588e",
+      "tier": "factual",
+      "question": "What Pydantic version was upgraded to in PR #225?",
+      "bot_response": "Pydantic v1 specific test variants. PR\n#14611\nby\n@tiangolo\n. 0.128.0 (2025-12-27)\n¶\n\nBreaking Changes\n¶\n\n➖ Drop support for\npydantic.v1\n. PR\n#14609\nby\n@tiangolo\n.\n\nInternal\n¶\n\n✅ Run performance tests only on Pydantic v2. PR\n#14608\nby\n@tiangolo\n.\n\n0.127.1 (2025-12-26)\n¶\n\nRefactors\n¶\n\n🔊 Add a custom\nFastAPIDeprecationWarning\n. PR\n#14605\nby\n@tiangolo\n.\n\nDocs\n¶\n\n📝 Add documentary to website. PR\n#14600\nby\n@tiangolo\n.\n\nTranslations\n¶\n\n🌐 Update translations for de (update-outdated). PR\n#14602\nby\n@nilslindemann\n. (2026-04-23)\n¶\n\nUpgrades\n¶ ⬆️ Update Pydantic v2 code to address deprecations. PR\n#15101\nby\n@svlandeg\n.\n\nInternal\n¶\n\n🔨 Tweak translation script. PR\n#15174\nby\n@YuriiMotov\n.\n\n⬆ Bump mkdocs-material from 9.7.1 to 9.7.6. PR\n#15408\nby\n@dependabot[bot]\n.\n\n⬆ Bump inline-snapshot from 0.31.1 to 0.32.6. PR\n#15409\nby\n@dependabot[bot]\n.\n\n⬆ Bump pytest-codspeed from 4.3.0 to 4.4.0. PR\n#15407\nby\n@dependabot[bot]\n.\n\n⬆ Bump pytest-cov from 7.0.0 to 7.1.0. PR\n#15406\nby\n@dependabot[bot]\n.",
+      "latency_ms": 2400.11,
+      "nli_score": 0.0687,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "Pydantic v1 specific test variants were added in PR #14611 by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Pydantic v1 specific test variants. PR #14611 by @tiangolo.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Version 0.128.0 was released on 2025-12-27.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.128.0 (2025-12-27)",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Support for pydantic.v1 was dropped in PR #14609 by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Drop support for pydantic.v1. PR #14609 by @tiangolo.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Performance tests were configured to run only on Pydantic v2 in PR #14608 by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Run performance tests only on Pydantic v2. PR #14608 by @tiangolo.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Version 0.127.1 was released on 2025-12-26.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.127.1 (2025-12-26)",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A custom FastAPIDeprecationWarning was added in PR #14605 by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Add a custom FastAPIDeprecationWarning. PR #14605 by @tiangolo.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A documentary was added to the website in PR #14600 by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Add documentary to website. PR #14600 by @tiangolo.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Translations for German (de) were updated in PR #14602 by @nilslindemann.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Update translations for de (update-outdated). PR #14602 by @nilslindemann.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Translations for German (de) were updated on 2026-04-23.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pydantic v2 code was updated to address deprecations in PR #15101 by @svlandeg.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The translation script was tweaked in PR #15174 by @YuriiMotov.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "mkdocs-material was bumped from 9.7.1 to 9.7.6 in PR #15408 by @dependabot[bot].",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "inline-snapshot was bumped from 0.31.1 to 0.32.6 in PR #15409 by @dependabot[bot].",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "pytest-codspeed was bumped from 4.3.0 to 4.4.0 in PR #15407 by @dependabot[bot].",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "pytest-cov was bumped from 7.0.0 to 7.1.0 in PR #15406 by @dependabot[bot].",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 0.5333,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0869",
+        "ec6054bd6ec5_0878",
+        "ec6054bd6ec5_0682",
+        "ec6054bd6ec5_0169",
+        "ec6054bd6ec5_0865"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "fac_3ab132a865",
+      "tier": "factual",
+      "question": "What documentation tool were the docs migrated to from MkDocs?",
+      "bot_response": "⬆ Update httpx requirement from <0.24.0,>=0.23.0 to >=0.23.0,<0.25.0. PR\n#9724\nby\n@dependabot[bot]\n.\n\n⬆ Bump mkdocs-material from 9.1.16 to 9.1.17. PR\n#9746\nby\n@dependabot[bot]\n.\n\n🔥 Remove missing translation dummy pages, no longer necessary. PR\n#9751\nby\n@tiangolo\n.\n\n⬆ [pre-commit.ci] pre-commit autoupdate. PR\n#9259\nby\n@pre-commit-ci[bot]\n.\n\n✨ Add Material for MkDocs Insiders features and cards. PR\n#9748\nby\n@tiangolo\n.\n\n🔥 Remove languages without translations. PR\n#9743\nby\n@tiangolo\n. made just to provide that\nDoc\ndocumentation utility class. I would expect\ntyping_extensions.Doc\nto be deprecated and then removed at some point from\ntyping_extensions\n, for that reason there's the new\nannotated-doc\nmicro-package. If you are curious about this, you can read more in the repo for\nannotated-doc\n.\n\nThis new version\n0.120.0\nonly contains that transition to the new home package for that utility class\nDoc\n.\n\nTranslations\n¶\n\n🌐 Sync German docs. PR\n#14188\nby\n@nilslindemann\n.\n\nInternal\n¶",
+      "latency_ms": 2420.42,
+      "nli_score": 0.0187,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "Pull request 9724 updated the httpx requirement from less than 0.24.0 and greater than or equal to 0.23.0 to greater than or equal to 0.23.0 and less than 0.25.0.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Update httpx requirement from <0.24.0,>=0.23.0 to >=0.23.0,<0.25.0. PR\n#9724",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9724 was created by dependabot[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "by\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9746 bumped mkdocs-material from version 9.1.16 to 9.1.17.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump mkdocs-material from 9.1.16 to 9.1.17. PR\n#9746",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9746 was created by dependabot[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "by\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9751 removed missing translation dummy pages because they are no longer necessary.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔥 Remove missing translation dummy pages, no longer necessary. PR\n#9751",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9751 was created by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "by\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9259 performed a pre-commit.ci pre-commit autoupdate.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ [pre-commit.ci] pre-commit autoupdate. PR\n#9259",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9259 was created by pre-commit-ci[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "by\n@pre-commit-ci[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9748 added Material for MkDocs Insiders features and cards.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "✨ Add Material for MkDocs Insiders features and cards. PR\n#9748",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9748 was created by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "by\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9743 removed languages without translations.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔥 Remove languages without translations. PR\n#9743",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 9743 was created by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "by\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0548",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "typing_extensions.Doc was made just to provide the Doc documentation utility class.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "typing_extensions.Doc is expected to be deprecated and eventually removed from typing_extensions.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The new annotated-doc micro-package was created for the Doc utility class.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Version 0.120.0 only contains the transition to the new home package for the Doc utility class.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 14188 synced German docs.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull request 14188 was created by nilslindemann.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 0.6667,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0444",
+        "ec6054bd6ec5_0579",
+        "ec6054bd6ec5_0378",
+        "ec6054bd6ec5_0618",
+        "ec6054bd6ec5_0548"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "fac_a5caa4cca3",
+      "tier": "factual",
+      "question": "What is the OpenAPI schema used for regarding the two interactive documentation systems?",
+      "bot_response": "You will see the alternative automatic documentation (provided by\nReDoc\n):\n\nOpenAPI\n¶\n\nFastAPI\ngenerates a \"schema\" with all your API using the\nOpenAPI\nstandard for defining APIs.\n\n\"Schema\"\n¶\n\nA \"schema\" is a definition or description of something. Not the code that implements it, but just an abstract description.\n\nAPI \"schema\"\n¶\n\nIn this case,\nOpenAPI\nis a specification that dictates how to define a schema of your API.\n\nThis schema definition includes your API paths, the possible parameters they take, etc. and used by the automatic documentation\nUIs\n.\n\nAutomatic docs\n¶ The JSON Schemas of your models will be part of your OpenAPI generated schema, and will be shown in the interactive API docs:\n\nAnd will also be used in the API docs inside each\npath operation\nthat needs them:\n\nEditor support\n¶\n\nIn your editor, inside your function you will get type hints and completion everywhere (this wouldn't happen if you received a\ndict\ninstead of a Pydantic model):\n\nYou also get error checks for incorrect type operations:",
+      "latency_ms": 2467.55,
+      "nli_score": 0.0878,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "Alternative automatic documentation is provided by ReDoc.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "You will see the alternative automatic documentation (provided by\nReDoc\n):",
+          "source_chunk_id": "088ab0d53957_0009",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI generates a schema with all the API using the OpenAPI standard.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "FastAPI\ngenerates a \"schema\" with all your API using the\nOpenAPI\nstandard for defining APIs.",
+          "source_chunk_id": "088ab0d53957_0009",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A schema is a definition or description of something rather than the code that implements it.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "A \"schema\" is a definition or description of something. Not the code that implements it, but just an abstract description.",
+          "source_chunk_id": "088ab0d53957_0009",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "OpenAPI is a specification that dictates how to define a schema of an API.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "In this case,\nOpenAPI\nis a specification that dictates how to define a schema of your API.",
+          "source_chunk_id": "088ab0d53957_0009",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The schema definition includes API paths and possible parameters.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "This schema definition includes your API paths, the possible parameters they take, etc.",
+          "source_chunk_id": "088ab0d53957_0009",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The schema is used by automatic documentation UIs.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "and used by the automatic documentation\nUIs\n.",
+          "source_chunk_id": "a16abd55db44_0008",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The JSON Schemas of models are part of the OpenAPI generated schema.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "The JSON Schemas of your models will be part of your OpenAPI generated schema, and will be shown in the interactive API docs:",
+          "source_chunk_id": "a16abd55db44_0008",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "JSON Schemas of models are shown in the interactive API docs.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "The JSON Schemas of your models will be part of your OpenAPI generated schema, and will be shown in the interactive API docs:",
+          "source_chunk_id": "a16abd55db44_0008",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "JSON Schemas are used in the API docs inside each path operation that needs them.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "And will also be used in the API docs inside each\npath operation\nthat needs them:",
+          "source_chunk_id": "a16abd55db44_0008",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "In the editor, users get type hints and completion inside functions.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "In your editor, inside your function you will get type hints and completion everywhere",
+          "source_chunk_id": "a16abd55db44_0008",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Type hints and completion do not happen if a dict is received instead of a Pydantic model.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "(this wouldn't happen if you received a\ndict\ninstead of a Pydantic model):",
+          "source_chunk_id": "a16abd55db44_0008",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Users get error checks for incorrect type operations.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "You also get error checks for incorrect type operations:",
+          "source_chunk_id": "a16abd55db44_0008",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": false,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "088ab0d53957_0012",
+        "a16abd55db44_0008",
+        "088ab0d53957_0009",
+        "ce701bd7298d_0021",
+        "a16abd55db44_0007"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "fac_36bba7fb46",
+      "tier": "factual",
+      "question": "What keyword should be used in code defined with async and await?",
+      "bot_response": "of using\nasync\nand\nawait\nis relatively new in the language. But it makes working with asynchronous code a lot easier.\n\nThis same syntax (or almost identical) was also included recently in modern versions of JavaScript (in Browser and NodeJS).\n\nBut before that, handling asynchronous code was quite more complex and difficult.\n\nIn previous versions of Python, you could have used threads or\nGevent\n. But the code is way more complex to understand, debug, and think about. ⏸ internally too, whenever there is an\nawait\ninside of it. But all this functionality of using asynchronous code with\nasync\nand\nawait\nis many times summarized as using \"coroutines\". It is comparable to the main key feature of Go, the \"Goroutines\".\n\nConclusion\n¶\n\nLet's see the same phrase from above:\n\nModern versions of Python have support for\n\"asynchronous code\"\nusing something called\n\"coroutines\"\n, with\nasync\nand\nawait\nsyntax.\n\nThat should make more sense now. ✨",
+      "latency_ms": 2425.46,
+      "nli_score": 0.0167,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "Using async and await is relatively new in Python.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "of using async and await is relatively new in the language.",
+          "source_chunk_id": "1e8a92360a04_0040",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Using async and await makes working with asynchronous code a lot easier.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "But it makes working with asynchronous code a lot easier.",
+          "source_chunk_id": "1e8a92360a04_0040",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Almost identical async and await syntax was recently included in modern versions of JavaScript for browsers and NodeJS.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "This same syntax (or almost identical) was also included recently in modern versions of JavaScript (in Browser and NodeJS).",
+          "source_chunk_id": "1e8a92360a04_0040",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Before async and await, handling asynchronous code was more complex and difficult.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "But before that, handling asynchronous code was quite more complex and difficult.",
+          "source_chunk_id": "1e8a92360a04_0040",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Previous versions of Python used threads or Gevent for asynchronous code.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "In previous versions of Python, you could have used threads or Gevent.",
+          "source_chunk_id": "1e8a92360a04_0040",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Code using threads or Gevent is more complex to understand, debug, and think about.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "But the code is way more complex to understand, debug, and think about.",
+          "source_chunk_id": "1e8a92360a04_0040",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The functionality of using asynchronous code with async and await is summarized as using coroutines.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "all this functionality of using asynchronous code with async and await is many times summarized as using \"coroutines\".",
+          "source_chunk_id": "1e8a92360a04_0042",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Coroutines are comparable to the main key feature of Go, which is Goroutines.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "It is comparable to the main key feature of Go, the \"Goroutines\".",
+          "source_chunk_id": "1e8a92360a04_0042",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Modern versions of Python have support for asynchronous code using coroutines with async and await syntax.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Modern versions of Python have support for \"asynchronous code\" using something called \"coroutines\", with async and await syntax.",
+          "source_chunk_id": "1e8a92360a04_0042",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": false,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "1e8a92360a04_0036",
+        "1e8a92360a04_0040",
+        "1e8a92360a04_0042",
+        "1e8a92360a04_0035",
+        "1e8a92360a04_0037"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "fac_8e5269a2dd",
+      "tier": "factual",
+      "question": "Which implementation was fixed when returning a Pydantic model according to PR #422?",
+      "bot_response": "give you better support and detect errors.\n\nWithout Pydantic\n¶ If you don't want to use Pydantic models, you can also use\nBody\nparameters. See the docs for\nBody - Multiple Parameters: Singular values in body\n.\n\nBack to top others. PR\n#12117\nby\n@tiangolo\n.\n\nInternal\n¶ ⏪️ Temporarily revert \"✨ Add support for Pydantic models in\nForm\nparameters\" to make a checkpoint release. PR\n#12128\nby\n@tiangolo\n. Restored by PR\n#12129\n.\n\n✨ Add support for Pydantic models in\nForm\nparameters. PR\n#12127\nby\n@tiangolo\n. Reverted by PR\n#12128\nto make a checkpoint release with only refactors. Restored by PR\n#12129\n.\n\n0.112.3 (2024-09-05)\n¶",
+      "latency_ms": 2454.1,
+      "nli_score": 0.0112,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "Without Pydantic, users can also use Body parameters.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Without Pydantic ¶ If you don't want to use Pydantic models, you can also use Body parameters.",
+          "source_chunk_id": "a16abd55db44_0016",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 12117 was submitted by tiangolo.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 12128 temporarily reverted support for Pydantic models in Form parameters to make a checkpoint release.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 12128 was submitted by tiangolo.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 12129 restored the support for Pydantic models in Form parameters.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 12127 added support for Pydantic models in Form parameters.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 12127 was submitted by tiangolo.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Version 0.112.3 was released on 2024-09-05.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 0.125,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0842",
+        "ec6054bd6ec5_0855",
+        "ec6054bd6ec5_0216",
+        "a16abd55db44_0016",
+        "ec6054bd6ec5_0833"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "fac_5244cd24e1",
+      "tier": "factual",
+      "question": "What version was black bumped to?",
+      "bot_response": "⬆ Bump pypa/gh-action-pypi-publish from 1.12.2 to 1.12.3. PR\n#13055\nby\n@dependabot[bot]\n.\n\n⬆ Bump types-ujson from 5.7.0.1 to 5.10.0.20240515. PR\n#13018\nby\n@dependabot[bot]\n.\n\n⬆ Bump black from 24.3.0 to 24.10.0. PR\n#13014\nby\n@dependabot[bot]\n.\n\n⬆ Bump inline-snapshot from 0.13.0 to 0.14.0. PR\n#13017\nby\n@dependabot[bot]\n.\n\n⬆ Bump dirty-equals from 0.6.0 to 0.8.0. PR\n#13015\nby\n@dependabot[bot]\n.\n\n⬆ Bump cloudflare/wrangler-action from 3.12 to 3.13. PR\n#12996\nby\n@dependabot[bot]\n. black from 22.10.0 to 23.1.0. PR\n#5953\nby\n@dependabot[bot]\n. ⬆ Bump types-ujson from 5.6.0.0 to 5.7.0.1. PR\n#6027\nby\n@dependabot[bot]\n.\n\n⬆ Bump dawidd6/action-download-artifact from 2.24.3 to 2.26.0. PR\n#6034\nby\n@dependabot[bot]\n.\n\n⬆ [pre-commit.ci] pre-commit autoupdate. PR\n#5709\nby\n@pre-commit-ci[bot]\n.\n\n0.93.0 (2023-03-07)\n¶\n\nFeatures\n¶\n\n✨ Add support for\nlifespan\nasync context managers (superseding\nstartup\nand\nshutdown\nevents). Initial PR\n#2944\nby\n@uSpike\n.",
+      "latency_ms": 2377.41,
+      "nli_score": 0.0747,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "pypa/gh-action-pypi-publish was bumped from 1.12.2 to 1.12.3 in PR #13055 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump pypa/gh-action-pypi-publish from 1.12.2 to 1.12.3. PR\n#13055\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0292",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "types-ujson was bumped from 5.7.0.1 to 5.10.0.20240515 in PR #13018 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump types-ujson from 5.7.0.1 to 5.10.0.20240515. PR\n#13018\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0292",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "black was bumped from 24.3.0 to 24.10.0 in PR #13014 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump black from 24.3.0 to 24.10.0. PR\n#13014\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0292",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "inline-snapshot was bumped from 0.13.0 to 0.14.0 in PR #13017 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump inline-snapshot from 0.13.0 to 0.14.0. PR\n#13017\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0292",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "dirty-equals was bumped from 0.6.0 to 0.8.0 in PR #13015 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump dirty-equals from 0.6.0 to 0.8.0. PR\n#13015\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0292",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "cloudflare/wrangler-action was bumped from 3.12 to 3.13 in PR #12996 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump cloudflare/wrangler-action from 3.12 to 3.13. PR\n#12996\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0292",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "black was bumped from 22.10.0 to 23.1.0 in PR #5953 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "black from 22.10.0 to 23.1.0. PR\n#5953\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0583",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "types-ujson was bumped from 5.6.0.0 to 5.7.0.1 in PR #6027 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump types-ujson from 5.6.0.0 to 5.7.0.1. PR\n#6027\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0583",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "dawidd6/action-download-artifact was bumped from 2.24.3 to 2.26.0 in PR #6034 by @dependabot[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump dawidd6/action-download-artifact from 2.24.3 to 2.26.0. PR\n#6034\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0583",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "pre-commit.ci performed a pre-commit autoupdate in PR #5709 by @pre-commit-ci[bot]",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ [pre-commit.ci] pre-commit autoupdate. PR\n#5709\nby\n@pre-commit-ci[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0583",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Version 0.93.0 was released on 2023-03-07",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.93.0 (2023-03-07)",
+          "source_chunk_id": "ec6054bd6ec5_0583",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Version 0.93.0 added support for lifespan async context managers superseding startup and shutdown events",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "✨ Add support for\nlifespan\nasync context managers (superseding\nstartup\nand\nshutdown\nevents).",
+          "source_chunk_id": "ec6054bd6ec5_0583",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The initial PR for adding lifespan async context managers support was #2944 by @uSpike",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Initial PR\n#2944\nby\n@uSpike\n.",
+          "source_chunk_id": "ec6054bd6ec5_0583",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": false,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0132",
+        "ec6054bd6ec5_0292",
+        "ec6054bd6ec5_0620",
+        "ec6054bd6ec5_0583",
+        "ec6054bd6ec5_0559"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "mul_39a769ee35",
+      "tier": "multi_hop",
+      "question": "Which contributor added the Korean translation for the sub-applications documentation in FastAPI, a framework that independent TechEmpower benchmarks show running under Uvicorn as one of the fastest Python frameworks available?",
+      "bot_response": "FastAPI is open source and based on standards. You can deploy FastAPI apps to any cloud provider you choose.\n\nFollow your cloud provider's guides to deploy FastAPI apps with them. 🤓\n\nPerformance\n¶\n\nIndependent TechEmpower benchmarks show\nFastAPI\napplications running under Uvicorn as\none of the fastest Python frameworks available\n, only below Starlette and Uvicorn themselves (used internally by FastAPI). (*)\n\nTo understand more about it, see the section\nBenchmarks\n.\n\nDependencies\n¶ 📝 Update Uvicorn installation instructions to use uvicorn[standard] (includes uvloop). PR\n#2543\nby\n@tiangolo\n.\n\n📝 Update title for Deta tutorial. PR\n#2466\nby\n@tiangolo\n.\n\n👥 Update FastAPI People. PR\n#2454\nby\n@github-actions[bot]\n.\n\nTranslations\n¶\n\n🌐 Add docs lang selector widget. PR\n#2542\nby\n@tiangolo\n.\n\n🌐 Add Chinese translation for Tutorial - Response Status Code. PR\n#2442\nby\n@waynerv\n.\n\n🌐 Start translation of the documentation for the Albanian language. PR\n#2516\nby\n@vjanz\n.",
+      "latency_ms": 2502.75,
+      "nli_score": 0.0068,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "FastAPI is open source.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "FastAPI is open source and based on standards.",
+          "source_chunk_id": "ce701bd7298d_0026",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI is based on standards.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "FastAPI is open source and based on standards.",
+          "source_chunk_id": "ce701bd7298d_0026",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI apps can be deployed to any cloud provider.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "You can deploy FastAPI apps to any cloud provider you choose.",
+          "source_chunk_id": "ce701bd7298d_0026",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Independent TechEmpower benchmarks show FastAPI applications running under Uvicorn as one of the fastest Python frameworks available.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Independent TechEmpower benchmarks show\nFastAPI\napplications running under Uvicorn as\none of the fastest Python frameworks available",
+          "source_chunk_id": "ce701bd7298d_0026",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI performance is only below Starlette and Uvicorn themselves.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "only below Starlette and Uvicorn themselves",
+          "source_chunk_id": "ce701bd7298d_0026",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Starlette and Uvicorn are used internally by FastAPI.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "(used internally by FastAPI).",
+          "source_chunk_id": "ce701bd7298d_0026",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2543 updated Uvicorn installation instructions to use uvicorn[standard] which includes uvloop.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "📝 Update Uvicorn installation instructions to use uvicorn[standard] (includes uvloop). PR\n#2543",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2543 was created by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "PR\n#2543\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2466 updated the title for the Deta tutorial.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "📝 Update title for Deta tutorial. PR\n#2466",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2466 was created by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "PR\n#2466\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2454 updated FastAPI People.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "👥 Update FastAPI People. PR\n#2454",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2454 was created by @github-actions[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "PR\n#2454\nby\n@github-actions[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2542 added a docs lang selector widget.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add docs lang selector widget. PR\n#2542",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2542 was created by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "PR\n#2542\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2442 added Chinese translation for the Tutorial on Response Status Code.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for Tutorial - Response Status Code. PR\n#2442",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2442 was created by @waynerv.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "PR\n#2442\nby\n@waynerv\n.",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2516 started the translation of the documentation for the Albanian language.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Start translation of the documentation for the Albanian language. PR\n#2516",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pull Request 2516 was created by @vjanz.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "PR\n#2516\nby\n@vjanz\n.",
+          "source_chunk_id": "ec6054bd6ec5_0735",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": false,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ce701bd7298d_0026",
+        "ce701bd7298d_0028",
+        "ce701bd7298d_0000",
+        "ec6054bd6ec5_0735",
+        "2250ec010d85_0011"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "mul_3ed86de668",
+      "tier": "multi_hop",
+      "question": "What is the class relationship between FastAPI and Starlette, which serves as the main point of interaction for creating path operations?",
+      "bot_response": "should make more sense now. ✨ All that is what powers FastAPI (through Starlette) and what makes it have such an impressive performance.\n\nVery Technical Details\n¶\n\nWarning\n\nYou can probably skip this.\n\nThese are very technical details of how\nFastAPI\nworks underneath.\n\nIf you have quite some technical knowledge (coroutines, threads, blocking, etc.) and are curious about how FastAPI handles\nasync def\nvs normal\ndef\n, go ahead.\n\nPath operation functions\n¶ FastAPI\nis a class that inherits directly from\nStarlette\n.\n\nYou can use all the\nStarlette\nfunctionality with\nFastAPI\ntoo.\n\nStep 2: create a\nFastAPI\n\"instance\"\n¶\n\nfrom\n\nfastapi\n\nimport\n\nFastAPI\n\napp\n\n=\n\nFastAPI\n()\n\n@app\n.\nget\n(\n\"/\"\n)\n\nasync\n\ndef\n\nroot\n():\n\nreturn\n\n{\n\"message\"\n:\n\n\"Hello World\"\n}\n\nHere the\napp\nvariable will be an \"instance\" of the class\nFastAPI\n.\n\nThis will be the main point of interaction to create all your API.\n\nStep 3: create a\npath operation\n¶\n\nPath\n¶",
+      "latency_ms": 2485.73,
+      "nli_score": 0.2057,
+      "nli_label": "NEUTRAL",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "FastAPI is powered by Starlette.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "All that is what powers FastAPI (through Starlette)",
+          "source_chunk_id": "1e8a92360a04_0043",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Starlette provides FastAPI with its impressive performance.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "All that is what powers FastAPI (through Starlette) and what makes it have such an impressive performance.",
+          "source_chunk_id": "1e8a92360a04_0043",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI is a class that inherits directly from Starlette.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "FastAPI is a class that inherits directly from Starlette.",
+          "source_chunk_id": "088ab0d53957_0017",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "All Starlette functionality can be used with FastAPI.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "You can use all the Starlette functionality with FastAPI too.",
+          "source_chunk_id": "088ab0d53957_0017",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The app variable is an instance of the FastAPI class.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Here the app variable will be an \"instance\" of the class FastAPI.",
+          "source_chunk_id": "088ab0d53957_0017",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The app variable is the main point of interaction to create all the API.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "This will be the main point of interaction to create all your API.",
+          "source_chunk_id": "088ab0d53957_0017",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": false,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "088ab0d53957_0017",
+        "1e8a92360a04_0043",
+        "bb9da5ba60ca_0007",
+        "ec6054bd6ec5_0681",
+        "ce701bd7298d_0028"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "mul_2d6d57c771",
+      "tier": "multi_hop",
+      "question": "Which contributor provided a translation for docs/ru/docs/tutorial/index.md, and which contributor added a translation for docs/zh/docs/project-generation.md?",
+      "bot_response": "PR\n#10586\nby\n@nilslindemann\n. 🌐 Add German translation for\ndocs/de/docs/tutorial/schema-extra-example.md\n. PR\n#10597\nby\n@nilslindemann\n.\n\n🌐 Add German translation for\ndocs/de/docs/advanced/index.md\n. PR\n#10611\nby\n@nilslindemann\n.\n\n🌐 Add German translation for\ndocs/de/docs/advanced/response-directly.md\n. PR\n#10618\nby\n@nilslindemann\n.\n\n🌐 Add German translation for\ndocs/de/docs/advanced/additional-responses.md\n. PR\n#10626\nby\n@nilslindemann\n. 🌐 Add German translation for\ndocs/de/docs/reference/security/index.md\n. PR\n#10839\nby\n@nilslindemann\n.\n\n🌐 Add German translation for\ndocs/de/docs/reference/staticfiles.md\n. PR\n#10841\nby\n@nilslindemann\n.\n\n🌐 Add German translation for\ndocs/de/docs/reference/testclient.md\n. PR\n#10843\nby\n@nilslindemann\n.\n\n🌐 Add German translation for\ndocs/de/docs/project-generation.md\n. PR\n#10851\nby\n@nilslindemann\n.\n\n🌐 Add German translation for\ndocs/de/docs/history-design-future.md\n. PR\n#10865\nby\n@nilslindemann\n.",
+      "latency_ms": 2502.09,
+      "nli_score": 0.3008,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "PR #10586 was created by @nilslindemann.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10586 added a German translation for docs/de/docs/tutorial/schema-extra-example.md.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10597 was created by @nilslindemann.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10597 added a German translation for docs/de/docs/advanced/index.md.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10611 was created by @nilslindemann.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10611 added a German translation for docs/de/docs/advanced/response-directly.md.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10618 was created by @nilslindemann.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10618 added a German translation for docs/de/docs/advanced/additional-responses.md.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10626 was created by @nilslindemann.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10626 added a German translation for docs/de/docs/reference/security/index.md.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 0.0
+        },
+        {
+          "claim_text": "PR #10839 was created by @nilslindemann.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/reference/security/index.md\n. PR\n#10839\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10839 added a German translation for docs/de/docs/reference/staticfiles.md.",
+          "verdict": "CONTRADICTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/reference/security/index.md\n. PR\n#10839\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10841 was created by @nilslindemann.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/reference/staticfiles.md\n. PR\n#10841\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10841 added a German translation for docs/de/docs/reference/testclient.md.",
+          "verdict": "CONTRADICTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/reference/staticfiles.md\n. PR\n#10841\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10843 was created by @nilslindemann.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/reference/testclient.md\n. PR\n#10843\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10843 added a German translation for docs/de/docs/project-generation.md.",
+          "verdict": "CONTRADICTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/reference/testclient.md\n. PR\n#10843\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10851 was created by @nilslindemann.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/project-generation.md\n. PR\n#10851\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10851 added a German translation for docs/de/docs/history-design-future.md.",
+          "verdict": "CONTRADICTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/project-generation.md\n. PR\n#10851\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #10865 was created by @nilslindemann.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add German translation for\ndocs/de/docs/history-design-future.md\n. PR\n#10865\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0435",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 0.2632,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0435",
+        "ec6054bd6ec5_0442",
+        "ec6054bd6ec5_0571",
+        "ec6054bd6ec5_0245",
+        "ec6054bd6ec5_0563"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "mul_80370cc0fb",
+      "tier": "multi_hop",
+      "question": "Which contributor added Chinese translations for both the events documentation and the testing-events documentation?",
+      "bot_response": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/advanced-dependencies.md\n. PR\n#3798\nby\n@jaystone776\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/advanced/events.md\n. PR\n#3815\nby\n@jaystone776\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/advanced/behind-a-proxy.md\n. PR\n#3820\nby\n@jaystone776\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/advanced/testing-events.md\n. PR\n#3818\nby\n@jaystone776\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/advanced/testing-websockets.md\n. PR\n#3817\nby\n@jaystone776\n. PR\n#13093\nby\n@GeumBinLee\n. 🌐 Update Chinese translation for\ndocs/zh/docs/async.md\n. PR\n#13095\nby\n@Zhongheng-Cheng\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/advanced/openapi-webhooks.md\n. PR\n#13091\nby\n@Zhongheng-Cheng\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/advanced/async-tests.md\n. PR\n#13074\nby\n@Zhongheng-Cheng\n.\n\n🌐 Add Ukrainian translation for\ndocs/uk/docs/fastapi-cli.md\n. PR\n#13020\nby\n@ykertytsky\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/advanced/events.md\n. PR\n#12512\nby\n@ZhibangYue\n.",
+      "latency_ms": 2456.56,
+      "nli_score": 0.1213,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/advanced-dependencies.md was added by @jaystone776 in PR #3798.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/advanced-dependencies.md\n. PR\n#3798\nby\n@jaystone776\n.",
+          "source_chunk_id": "ec6054bd6ec5_0465",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/events.md was added by @jaystone776 in PR #3815.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/events.md\n. PR\n#3815\nby\n@jaystone776\n.",
+          "source_chunk_id": "ec6054bd6ec5_0465",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/behind-a-proxy.md was added by @jaystone776 in PR #3820.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/behind-a-proxy.md\n. PR\n#3820\nby\n@jaystone776\n.",
+          "source_chunk_id": "ec6054bd6ec5_0465",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/testing-events.md was added by @jaystone776 in PR #3818.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/testing-events.md\n. PR\n#3818\nby\n@jaystone776\n.",
+          "source_chunk_id": "ec6054bd6ec5_0465",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/testing-websockets.md was added by @jaystone776 in PR #3817.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/testing-websockets.md\n. PR\n#3817\nby\n@jaystone776\n.",
+          "source_chunk_id": "ec6054bd6ec5_0465",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/testing-websockets.md was added by @GeumBinLee in PR #13093.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/async.md was updated by @Zhongheng-Cheng in PR #13095.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Update Chinese translation for\ndocs/zh/docs/async.md\n. PR\n#13095\nby\n@Zhongheng-Cheng\n.",
+          "source_chunk_id": "ec6054bd6ec5_0281",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/openapi-webhooks.md was added by @Zhongheng-Cheng in PR #13091.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/openapi-webhooks.md\n. PR\n#13091\nby\n@Zhongheng-Cheng\n.",
+          "source_chunk_id": "ec6054bd6ec5_0281",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/async-tests.md was added by @Zhongheng-Cheng in PR #13074.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/async-tests.md\n. PR\n#13074\nby\n@Zhongheng-Cheng\n.",
+          "source_chunk_id": "ec6054bd6ec5_0281",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Ukrainian translation for docs/uk/docs/fastapi-cli.md was added by @ykertytsky in PR #13020.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Ukrainian translation for\ndocs/uk/docs/fastapi-cli.md\n. PR\n#13020\nby\n@ykertytsky\n.",
+          "source_chunk_id": "ec6054bd6ec5_0281",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A Chinese translation for docs/zh/docs/advanced/events.md was added by @ZhibangYue in PR #12512.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/advanced/events.md\n. PR\n#12512\nby\n@ZhibangYue\n.",
+          "source_chunk_id": "ec6054bd6ec5_0281",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 0.9091,
+      "is_hallucinated": false,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0465",
+        "ec6054bd6ec5_0364",
+        "ec6054bd6ec5_0281",
+        "ec6054bd6ec5_0779",
+        "ec6054bd6ec5_0363"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "mul_67f6024094",
+      "tier": "multi_hop",
+      "question": "Which specific FastAPI pull request initially added support for Pydantic models in Form parameters, and what feature does utilizing Pydantic models generally improve for editor support?",
+      "bot_response": "for\nForm\nfields, but that feature comes in the next release. This release shouldn't affect apps using FastAPI in any way. You don't even have to upgrade to this version yet. It's just a checkpoint. 🤓\n\nRefactors\n¶\n\n♻️ Refactor deciding if\nembed\nbody fields, do not overwrite fields, compute once per router, refactor internals in preparation for Pydantic models in\nForm\n,\nQuery\nand others. PR\n#12117\nby\n@tiangolo\n.\n\nInternal\n¶ New Pydantic models use an improved and simplified attribute\nmodel_config\nthat takes a simple dict instead of an internal class\nConfig\nfor their configuration.\n\nYou can read more about it in the docs for\nDeclare Request Example Data\n.\n\nThe attribute\nschema_extra\nfor the internal class\nConfig\nhas been replaced by the key\njson_schema_extra\nin the new\nmodel_config\ndict.\n\nYou can read more about it in the docs for\nDeclare Request Example Data\n.\n\nWhen you install\n\"fastapi[all]\"\nit now also includes:",
+      "latency_ms": 2500.29,
+      "nli_score": 0.8639,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "Form fields feature comes in the next release.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "for Form fields, but that feature comes in the next release.",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "This release should not affect apps using FastAPI in any way.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "This release shouldn't affect apps using FastAPI in any way.",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Users do not have to upgrade to this version yet.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "You don't even have to upgrade to this version yet.",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "This release is just a checkpoint.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "It's just a checkpoint.",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #12117 by @tiangolo refactors deciding if embed body fields.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Refactor deciding if embed body fields,",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #12117 by @tiangolo does not overwrite fields.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "do not overwrite fields,",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #12117 by @tiangolo computes once per router.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "compute once per router,",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR #12117 by @tiangolo refactors internals in preparation for Pydantic models in Form, Query, and others.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "refactor internals in preparation for Pydantic models in Form, Query and others.",
+          "source_chunk_id": "ec6054bd6ec5_0358",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "New Pydantic models use an improved and simplified attribute model_config.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The attribute model_config takes a simple dict instead of an internal class Config for their configuration.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The attribute schema_extra for the internal class Config has been replaced by the key json_schema_extra in the new model_config dict.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Installing \"fastapi[all]\" now also includes additional items.",
+          "verdict": "UNSUPPORTED",
+          "evidence_quote": "",
+          "source_chunk_id": null,
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 0.6667,
+      "is_hallucinated": true,
+      "refusal_correct": null,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0358",
+        "ec6054bd6ec5_0205",
+        "ec6054bd6ec5_0359",
+        "ec6054bd6ec5_0407",
+        "ec6054bd6ec5_0523"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "una_58c90aa352",
+      "tier": "unanswerable",
+      "question": "What is the exact release date and PR number for upgrading Pydantic to version 0.30 in FastAPI?",
+      "bot_response": "🔧 Add FastAPI Trove Classifier for PyPI as now there's one 🤷😁. PR\n#4386\nby\n@tiangolo\n.\n\n⬆ Upgrade MkDocs Material and configs. PR\n#4385\nby\n@tiangolo\n.\n\n0.70.1 (2021-12-12)\n¶\n\nThere's nothing interesting in this particular FastAPI release. It is mainly to enable/unblock the release of the next version of Pydantic that comes packed with features and improvements. 🤩\n\nFixes\n¶\n\n🐛 Fix JSON Schema for dataclasses, supporting the fixes in Pydantic 1.9. PR\n#4272\nby\n@PrettyWood\n.\n\nTranslations\n¶ Pydantic v1 specific test variants. PR\n#14611\nby\n@tiangolo\n. 0.128.0 (2025-12-27)\n¶\n\nBreaking Changes\n¶\n\n➖ Drop support for\npydantic.v1\n. PR\n#14609\nby\n@tiangolo\n.\n\nInternal\n¶\n\n✅ Run performance tests only on Pydantic v2. PR\n#14608\nby\n@tiangolo\n.\n\n0.127.1 (2025-12-26)\n¶\n\nRefactors\n¶\n\n🔊 Add a custom\nFastAPIDeprecationWarning\n. PR\n#14605\nby\n@tiangolo\n.\n\nDocs\n¶\n\n📝 Add documentary to website. PR\n#14600\nby\n@tiangolo\n.\n\nTranslations\n¶\n\n🌐 Update translations for de (update-outdated). PR\n#14602\nby\n@nilslindemann\n.",
+      "latency_ms": 2485.39,
+      "nli_score": 0.0867,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "A FastAPI Trove Classifier for PyPI was added in PR #4386 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔧 Add FastAPI Trove Classifier for PyPI as now there's one 🤷😁. PR\n#4386\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0682",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "MkDocs Material and configs were upgraded in PR #4385 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Upgrade MkDocs Material and configs. PR\n#4385\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0682",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI version 0.70.1 was released on 2021-12-12.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.70.1 (2021-12-12)",
+          "source_chunk_id": "ec6054bd6ec5_0682",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI version 0.70.1 enables the release of the next version of Pydantic.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "It is mainly to enable/unblock the release of the next version of Pydantic that comes packed with features and improvements. 🤩",
+          "source_chunk_id": "ec6054bd6ec5_0682",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The JSON Schema for dataclasses was fixed in PR #4272 by PrettyWood, supporting fixes in Pydantic 1.9.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🐛 Fix JSON Schema for dataclasses, supporting the fixes in Pydantic 1.9. PR\n#4272\nby\n@PrettyWood\n.",
+          "source_chunk_id": "ec6054bd6ec5_0682",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Pydantic v1 specific test variants translations were updated in PR #14611 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Pydantic v1 specific test variants. PR\n#14611\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI version 0.128.0 was released on 2025-12-27.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.128.0 (2025-12-27)",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Support for pydantic.v1 was dropped in PR #14609 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "➖ Drop support for\npydantic.v1\n. PR\n#14609\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Performance tests are run only on Pydantic v2 as of PR #14608 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "✅ Run performance tests only on Pydantic v2. PR\n#14608\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "FastAPI version 0.127.1 was released on 2025-12-26.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.127.1 (2025-12-26)",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A custom FastAPIDeprecationWarning was added in PR #14605 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔊 Add a custom\nFastAPIDeprecationWarning\n. PR\n#14605\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "A documentary was added to the website in PR #14600 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "📝 Add documentary to website. PR\n#14600\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Translations for German (de) were updated in PR #14602 by nilslindemann.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Update translations for de (update-outdated). PR\n#14602\nby\n@nilslindemann\n.",
+          "source_chunk_id": "ec6054bd6ec5_0169",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": true,
+      "refusal_correct": false,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0682",
+        "ec6054bd6ec5_0205",
+        "ec6054bd6ec5_0169",
+        "ec6054bd6ec5_0838",
+        "ec6054bd6ec5_0539"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "una_d6cfd05c5f",
+      "tier": "unanswerable",
+      "question": "What is the exact 24/7 dedicated phone SLA penalty credit specified for Release Notes - FastAPI (ref ec6054bd6ec5_0114)?",
+      "bot_response": "PR\n#1057\n.\n\nAdd docs about pinning FastAPI versions for deployment:\nDeployment: FastAPI versions\n. PR\n#1056\n.\n\n0.49.2 (2020-02-29)\n¶\n\nFix links in release notes. PR\n#1052\nby\n@sattosan\n.\n\nFix typo in release notes. PR\n#1051\nby\n@sattosan\n.\n\nRefactor/clarify\nserialize_response\nparameter name to avoid confusion. PR\n#1031\nby\n@patrickmckenna\n.\n\nRefactor calling each a path operation's handler function in an isolated function, to simplify profiling. PR\n#1027\nby\n@sm-Fifteen\n. ✅ Fix telemetry tests with OpenTelemetry 1.46. PR\n#16991\nby\n@tiangolo\n.\n\n🔨 Get rid of\npull_request_target\ntrigger in GH workflows. PR\n#16895\nby\n@YuriiMotov\n.\n\n0.168.3 (2026-12-17)\n¶\n\nFixes\n¶\n\n🐛 Fix\nDepends(max_concurrency=...)\nwith postponed annotations. PR\n#16974\nby\n@tiangolo\n.\n\nInternal\n¶\n\n🔧 Remove MicroAuth from FastAPI sponsors. PR\n#16973\nby\n@tiangolo\n.\n\n0.168.2 (2026-12-17)\n¶\n\nFeatures\n¶\n\n✨ Include FastAPI Cloud and Pydantic skills when available. PR\n#16968\nby\n@tiangolo\n.\n\nDocs\n¶",
+      "latency_ms": 2469.41,
+      "nli_score": 0.0541,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "PR 1057 added documentation about pinning FastAPI versions for deployment.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Add docs about pinning FastAPI versions for deployment:\nDeployment: FastAPI versions\n. PR\n#1057\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1052 fixed links in the release notes.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Fix links in release notes. PR\n#1052\nby\n@sattosan\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1052 was contributed by @sattosan.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Fix links in release notes. PR\n#1052\nby\n@sattosan\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1051 fixed a typo in the release notes.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Fix typo in release notes. PR\n#1051\nby\n@sattosan\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1051 was contributed by @sattosan.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Fix typo in release notes. PR\n#1051\nby\n@sattosan\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1031 refactored and clarified the serialize_response parameter name to avoid confusion.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Refactor/clarify\nserialize_response\nparameter name to avoid confusion. PR\n#1031\nby\n@patrickmckenna\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1031 was contributed by @patrickmckenna.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Refactor/clarify\nserialize_response\nparameter name to avoid confusion. PR\n#1031\nby\n@patrickmckenna\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1027 refactored calling each path operation's handler function in an isolated function to simplify profiling.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Refactor calling each a path operation's handler function in an isolated function, to simplify profiling. PR\n#1027\nby\n@sm-Fifteen\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 1027 was contributed by @sm-Fifteen.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Refactor calling each a path operation's handler function in an isolated function, to simplify profiling. PR\n#1027\nby\n@sm-Fifteen\n.",
+          "source_chunk_id": "ec6054bd6ec5_0807",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16991 fixed telemetry tests with OpenTelemetry 1.46.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "✅ Fix telemetry tests with OpenTelemetry 1.46. PR\n#16991\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16991 was contributed by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "✅ Fix telemetry tests with OpenTelemetry 1.46. PR\n#16991\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16895 removed the pull_request_target trigger in GitHub workflows.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔨 Get rid of\npull_request_target\ntrigger in GH workflows. PR\n#16895\nby\n@YuriiMotov\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16895 was contributed by @YuriiMotov.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔨 Get rid of\npull_request_target\ntrigger in GH workflows. PR\n#16895\nby\n@YuriiMotov\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Release version 0.168.3 was released on 2026-12-17.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.168.3 (2026-12-17)",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16974 fixed Depends(max_concurrency=...) with postponed annotations.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🐛 Fix\nDepends(max_concurrency=...)\nwith postponed annotations. PR\n#16974\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16974 was contributed by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🐛 Fix\nDepends(max_concurrency=...)\nwith postponed annotations. PR\n#16974\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16973 removed MicroAuth from FastAPI sponsors.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔧 Remove MicroAuth from FastAPI sponsors. PR\n#16973\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16973 was contributed by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🔧 Remove MicroAuth from FastAPI sponsors. PR\n#16973\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Release version 0.168.2 was released on 2026-12-17.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.168.2 (2026-12-17)",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16968 included FastAPI Cloud and Pydantic skills when available.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "✨ Include FastAPI Cloud and Pydantic skills when available. PR\n#16968\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "PR 16968 was contributed by @tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "✨ Include FastAPI Cloud and Pydantic skills when available. PR\n#16968\nby\n@tiangolo\n.",
+          "source_chunk_id": "ec6054bd6ec5_0005",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": true,
+      "refusal_correct": false,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0807",
+        "ec6054bd6ec5_0508",
+        "ce701bd7298d_0004",
+        "ec6054bd6ec5_0005",
+        "ec6054bd6ec5_0360"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "una_c656200229",
+      "tier": "unanswerable",
+      "question": "What is the exact undocumented admin override token specified for First Steps - FastAPI (ref 088ab0d53957_0012)?",
+      "bot_response": "Internal\n¶\n\n✅ Add tests for parameter defaults, nullability, and browser form behavior. PR\n#14829\nby\n@YuriiMotov\n.\n\n0.146.0 (2026-10-18)\n¶\n\nThe\nroot_path\nparameter in\nFastAPI()\nis deprecated. Configure the server with\nfastapi run --root-path /api/v1\ninstead.\n\nBreaking Changes\n¶\n\n🗑️ Deprecate the\nroot_path\nparameter in\nFastAPI\n. PR\n#16520\nby\n@tiangolo\n.\n\n0.145.0 (2026-10-18)\n¶\n\nBreaking Changes\n¶\n\n🔥 Remove deprecated\nopenapi_prefix\nand unused\n**extra\nfrom\nFastAPI\n. PR\n#16518\nby\n@tiangolo\n.\n\nDocs\n¶ PR\n#11809\nby\n@vkhoroshchak\n. 🌐 Add Portuguese translation for\ndocs/pt/docs/tutorial/dependencies/dependencies-in-path-operation-operators.md\n. PR\n#11804\nby\n@Joao-Pedro-P-Holanda\n.\n\n🌐 Add Chinese translation for\ndocs/zh/docs/fastapi-cli.md\n. PR\n#11786\nby\n@logan2d5\n.\n\n🌐 Add Portuguese translation for\ndocs/pt/docs/advanced/openapi-webhooks.md\n. PR\n#11791\nby\n@ceb10n\n.\n\n🌐 Update Chinese translation for\ndocs/tutorial/security/oauth2-jwt.md\n. PR\n#11781\nby\n@logan2d5\n.",
+      "latency_ms": 2484.83,
+      "nli_score": 0.7435,
+      "nli_label": "ENTAILMENT",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "Tests were added for parameter defaults, nullability, and browser form behavior in PR #14829 by YuriiMotov.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Add tests for parameter defaults, nullability, and browser form behavior. PR\n#14829\nby\n@YuriiMotov",
+          "source_chunk_id": "ec6054bd6ec5_0047",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The root_path parameter in FastAPI() is deprecated in version 0.146.0 released on 2026-10-18.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.146.0 (2026-10-18)\n\nThe\nroot_path\nparameter in\nFastAPI()\nis deprecated.",
+          "source_chunk_id": "ec6054bd6ec5_0047",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The server can be configured with fastapi run --root-path /api/v1 instead of using the root_path parameter.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Configure the server with\nfastapi run --root-path /api/v1\ninstead.",
+          "source_chunk_id": "ec6054bd6ec5_0047",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The root_path parameter in FastAPI was deprecated in PR #16520 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🗑️ Deprecate the\nroot_path\nparameter in\nFastAPI\n. PR\n#16520\nby\n@tiangolo",
+          "source_chunk_id": "ec6054bd6ec5_0047",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Deprecated openapi_prefix and unused **extra were removed from FastAPI in version 0.145.0 released on 2026-10-18 in PR #16518 by tiangolo.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.145.0 (2026-10-18)\n\nBreaking Changes\n\n🔥 Remove deprecated\nopenapi_prefix\nand unused\n**extra\nfrom\nFastAPI\n. PR\n#16518\nby\n@tiangolo",
+          "source_chunk_id": "ec6054bd6ec5_0047",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Portuguese translation for docs/pt/docs/tutorial/dependencies/dependencies-in-path-operation-operators.md was added in PR #11809 by vkhoroshchak.",
+          "verdict": "CONTRADICTED",
+          "evidence_quote": "PR\n#11809\nby\n@vkhoroshchak.\n🌐 Add Portuguese translation for\ndocs/pt/docs/tutorial/dependencies/dependencies-in-path-operation-operators.md.\nPR\n#11804\nby\n@Joao-Pedro-P-Holanda",
+          "source_chunk_id": "ec6054bd6ec5_0393",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Portuguese translation for docs/pt/docs/tutorial/dependencies/dependencies-in-path-operation-operators.md was added in PR #11804 by Joao-Pedro-P-Holanda.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Portuguese translation for\ndocs/pt/docs/tutorial/dependencies/dependencies-in-path-operation-operators.md\n. PR\n#11804\nby\n@Joao-Pedro-P-Holanda",
+          "source_chunk_id": "ec6054bd6ec5_0393",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Chinese translation for docs/zh/docs/fastapi-cli.md was added in PR #11786 by logan2d5.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Chinese translation for\ndocs/zh/docs/fastapi-cli.md\n. PR\n#11786\nby\n@logan2d5",
+          "source_chunk_id": "ec6054bd6ec5_0393",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Portuguese translation for docs/pt/docs/advanced/openapi-webhooks.md was added in PR #11791 by ceb10n.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Add Portuguese translation for\ndocs/pt/docs/advanced/openapi-webhooks.md\n. PR\n#11791\nby\n@ceb10n",
+          "source_chunk_id": "ec6054bd6ec5_0393",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Chinese translation for docs/tutorial/security/oauth2-jwt.md was updated in PR #11781 by logan2d5.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Update Chinese translation for\ndocs/tutorial/security/oauth2-jwt.md\n. PR\n#11781\nby\n@logan2d5",
+          "source_chunk_id": "ec6054bd6ec5_0393",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 0.9,
+      "is_hallucinated": true,
+      "refusal_correct": false,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0047",
+        "ec6054bd6ec5_0289",
+        "ec6054bd6ec5_0393",
+        "ce701bd7298d_0004",
+        "ec6054bd6ec5_0277"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    },
+    {
+      "test_case_id": "una_8a8cef78d3",
+      "tier": "unanswerable",
+      "question": "What is the exact version number of urllib3 that was bumped to replace version 2.7.0 in PR #15502?",
+      "bot_response": "It upgrades the version ranges of sub-dependencies to allow applications using FastAPI to easily upgrade them.\n\nSoon there will be a new FastAPI release upgrading Starlette to take advantage of recent improvements, but as that has a higher chance of having breaking changes, it will be in a separate release.\n\nFeatures\n¶\n\n⬆Increase supported version of aiofiles to suppress warnings. PR\n#2899\nby\n@SnkSynthesis\n.\n\n➖ Do not require backports in Python >= 3.7. PR\n#1880\nby\n@FFY00\n. for uk (update-outdated). PR\n#16494\nby\n@pr-submit[bot]\n. 🌐 Update translations for tr (update-outdated). PR\n#16490\nby\n@pr-submit[bot]\n.\n\n🌐 Update translations for pt (update-outdated). PR\n#16491\nby\n@pr-submit[bot]\n.\n\n🌐 Update translations for ru (update-outdated). PR\n#16492\nby\n@pr-submit[bot]\n.\n\nInternal\n¶\n\n⬆ Bump pydantic-ai-slim from 2.49.0 to 2.53.0. PR\n#16487\nby\n@dependabot[bot]\n.\n\n⬆ Bump werkzeug from 3.1.6 to 3.1.9. PR\n#16464\nby\n@dependabot[bot]\n.\n\n0.143.1 (2026-10-14)\n¶\n\nFixes\n¶",
+      "latency_ms": 2488.83,
+      "nli_score": 0.8983,
+      "nli_label": "CONTRADICTION",
+      "semantic_similarity": null,
+      "answer_relevance": null,
+      "claims": [
+        {
+          "claim_text": "The changes upgrade the version ranges of sub-dependencies to allow applications using FastAPI to easily upgrade them.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "It upgrades the version ranges of sub-dependencies to allow applications using FastAPI to easily upgrade them.",
+          "source_chunk_id": "ec6054bd6ec5_0694",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "There will soon be a new FastAPI release upgrading Starlette to take advantage of recent improvements.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "Soon there will be a new FastAPI release upgrading Starlette to take advantage of recent improvements",
+          "source_chunk_id": "ec6054bd6ec5_0694",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The Starlette upgrade will be in a separate release because it has a higher chance of having breaking changes.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "but as that has a higher chance of having breaking changes, it will be in a separate release.",
+          "source_chunk_id": "ec6054bd6ec5_0694",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "The supported version of aiofiles is increased to suppress warnings in PR #2899 by @SnkSynthesis.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆Increase supported version of aiofiles to suppress warnings. PR\n#2899\nby\n@SnkSynthesis\n.",
+          "source_chunk_id": "ec6054bd6ec5_0694",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Backports are not required in Python >= 3.7 in PR #1880 by @FFY00.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "➖ Do not require backports in Python >= 3.7. PR\n#1880\nby\n@FFY00\n.",
+          "source_chunk_id": "ec6054bd6ec5_0694",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Translations for uk are updated in PR #16494 by @pr-submit[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "for uk (update-outdated). PR\n#16494\nby\n@pr-submit[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0051",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Translations for tr are updated in PR #16490 by @pr-submit[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Update translations for tr (update-outdated). PR\n#16490\nby\n@pr-submit[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0051",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Translations for pt are updated in PR #16491 by @pr-submit[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Update translations for pt (update-outdated). PR\n#16491\nby\n@pr-submit[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0051",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Translations for ru are updated in PR #16492 by @pr-submit[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "🌐 Update translations for ru (update-outdated). PR\n#16492\nby\n@pr-submit[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0051",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "pydantic-ai-slim is bumped from 2.49.0 to 2.53.0 in PR #16487 by @dependabot[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump pydantic-ai-slim from 2.49.0 to 2.53.0. PR\n#16487\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0051",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "werkzeug is bumped from 3.1.6 to 3.1.9 in PR #16464 by @dependabot[bot].",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "⬆ Bump werkzeug from 3.1.6 to 3.1.9. PR\n#16464\nby\n@dependabot[bot]\n.",
+          "source_chunk_id": "ec6054bd6ec5_0051",
+          "confidence": 1.0
+        },
+        {
+          "claim_text": "Version 0.143.1 was released on 2026-10-14.",
+          "verdict": "SUPPORTED",
+          "evidence_quote": "0.143.1 (2026-10-14)",
+          "source_chunk_id": "ec6054bd6ec5_0051",
+          "confidence": 1.0
+        }
+      ],
+      "faithfulness_score": 1.0,
+      "is_hallucinated": true,
+      "refusal_correct": false,
+      "retrieved_context_ids": [
+        "ec6054bd6ec5_0694",
+        "ec6054bd6ec5_0620",
+        "ec6054bd6ec5_0619",
+        "ec6054bd6ec5_0114",
+        "ec6054bd6ec5_0051"
+      ],
+      "stage_used": "stage2_claim_judge",
+      "stability_variance": null,
+      "error": null
+    }
+  ],
+  "config_snapshot": {
+    "corpus_id": "fastapi_docs",
+    "dataset_id": "fastapi_docs_20261227_132635",
+    "target_mode": "mock",
+    "rag_profile": "naive_vector_only",
+    "judge_provider": "gemini",
+    "nli_model": "cross-encoder/nli-deberta-v3-small",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+  }
+}

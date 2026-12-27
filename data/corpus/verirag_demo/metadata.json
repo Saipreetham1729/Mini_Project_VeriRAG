@@ -1,0 +1,9 @@
+{
+  "corpus_id": "verirag_demo",
+  "embedding_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "rrf_k": 60,
+  "dense_weight": 0.5,
+  "sparse_weight": 0.5,
+  "num_chunks": 3,
+  "saved_at": "2026-12-27T13:09:03.442746+00:00"
+}

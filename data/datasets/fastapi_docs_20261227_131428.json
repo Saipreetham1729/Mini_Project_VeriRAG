@@ -1,0 +1,222 @@
+{
+  "dataset_id": "fastapi_docs_20261227_131428",
+  "corpus_id": "fastapi_docs",
+  "created_at": "2026-12-27T13:14:28.623156Z",
+  "cases": [
+    {
+      "id": "fac_bb5bfdc621",
+      "tier": "factual",
+      "question": "Чи є FastAPI проєктом з відкритим кодом?",
+      "expected_ground_truth": "Так",
+      "source_chunk_ids": [
+        "c7fd3825e9f7_0028"
+      ],
+      "metadata": {
+        "rationale": "У тексті зазначено, що FastAPI - проєкт з відкритим кодом.",
+        "source_url": "https://fastapi.tiangolo.com/uk/"
+      }
+    },
+    {
+      "id": "fac_d9928d54b3",
+      "tier": "factual",
+      "question": "वैकल्पिक API दस्तावेज़ के लिए किस URL पर जाना होगा?",
+      "expected_ground_truth": "http://127.0.0.1:8000/redoc",
+      "source_chunk_ids": [
+        "da3a445ffb19_0018"
+      ],
+      "metadata": {
+        "rationale": "The passage explicitly mentions the URL http://127.0.0.1:8000/redoc for the alternative API documentation.",
+        "source_url": "https://fastapi.tiangolo.com/hi/"
+      }
+    },
+    {
+      "id": "fac_1f75934171",
+      "tier": "factual",
+      "question": "¿De qué red a qué tipos convierte los datos de entrada la característica mencionada?",
+      "expected_ground_truth": "De la red a los datos y tipos de Python.",
+      "source_chunk_ids": [
+        "a380f2b48b8a_0021"
+      ],
+      "metadata": {
+        "rationale": "El texto indica explícitamente que la conversión de datos de entrada es de la red a los datos y tipos de Python.",
+        "source_url": "https://fastapi.tiangolo.com/es/"
+      }
+    },
+    {
+      "id": "fac_3f9492c0b1",
+      "tier": "factual",
+      "question": "FastAPI ऐप को FastAPI Cloud पर deploy करने के लिए किस कमांड का उपयोग किया जाता है?",
+      "expected_ground_truth": "uv run fastapi deploy",
+      "source_chunk_ids": [
+        "da3a445ffb19_0026"
+      ],
+      "metadata": {
+        "rationale": "The passage explicitly states the command used to deploy the FastAPI app to FastAPI Cloud.",
+        "source_url": "https://fastapi.tiangolo.com/hi/"
+      }
+    },
+    {
+      "id": "fac_362424f24a",
+      "tier": "factual",
+      "question": "Quel est le principal sponsor et financeur des projets open source FastAPI and friends ?",
+      "expected_ground_truth": "FastAPI Cloud",
+      "source_chunk_ids": [
+        "c376eaf93463_0031"
+      ],
+      "metadata": {
+        "rationale": "La question interroge directement le texte pour identifier le principal sponsor des projets open source mentionnés.",
+        "source_url": "https://fastapi.tiangolo.com/fr/"
+      }
+    },
+    {
+      "id": "fac_88a228fc1b",
+      "tier": "factual",
+      "question": "На скільки відсотків пришвидшується розробка функціоналу згідно з текстом?",
+      "expected_ground_truth": "приблизно на 200%-300%",
+      "source_chunk_ids": [
+        "c7fd3825e9f7_0002"
+      ],
+      "metadata": {
+        "rationale": "Directly extracted from the first bullet point in the passage.",
+        "source_url": "https://fastapi.tiangolo.com/uk/"
+      }
+    },
+    {
+      "id": "mul_459e121092",
+      "tier": "multi_hop",
+      "question": "How do the documented details about FastAPI - FastAPI (da3a445ffb19_0029) and FastAPI - FastAPI (f2c16ccde95a_0003) relate to each other?",
+      "expected_ground_truth": "निर्भरताएँ\n¶\n\nFastAPI, Pydantic और Starlette पर निर्भर करता है।\n\nstandard\nनिर्भरताएँ\n¶\n\nजब आप\nuv add \"fastapi[standard]\"\nके साथ FastAPI install करते हैं, तो यह\nstandard\nसमूह की वैकल्पिक निर्भरताओं के साथ आता है:\n\nPydantic द्वारा उपयोग किया गया:\n\nemail-validator\n- ईमेल वैधीकरण के लिए।\n\nStarlette द्वारा उपयोग किया गया:\n\nhttpx2\n(या\nhttpx\n) -\nTestClient\nद्वारा उपयोग किया जाता है।\n\njinja2\n- यदि आप default टेम्पलेट कॉन्फ़िगरेशन का उपयोग करना चाहते हैं तो required। Additionally, Einfach\n: So konzipiert, dass es einfach zu benutzen und zu erlernen ist.",
+      "source_chunk_ids": [
+        "da3a445ffb19_0029",
+        "f2c16ccde95a_0003"
+      ],
+      "metadata": {
+        "rationale": "Heuristic multi-hop synthesis fallback across two chunks.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/hi/",
+          "https://fastapi.tiangolo.com/de/"
+        ]
+      }
+    },
+    {
+      "id": "mul_f777315fe5",
+      "tier": "multi_hop",
+      "question": "Welches Unternehmen, das laut Passage A ein Krisenmanagement-Orchestrierungsframework namens Dispatch erstellt hat, nutzt FastAPI, während Passage B beschreibt, dass FastAPI automatisch GET- und PUT-Anfragen für Parameter wie item_id validiert?",
+      "expected_ground_truth": "Netflix",
+      "source_chunk_ids": [
+        "f2c16ccde95a_0005",
+        "94cfb59b71b5_0011"
+      ],
+      "metadata": {
+        "rationale": "Passage A mentions Netflix created Dispatch using FastAPI, and Passage B describes FastAPI's validation features for GET and PUT requests. Combining both allows us to identify Netflix as the company mentioned in Passage A that relates to the FastAPI framework described in Passage B.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/de/",
+          "https://fastapi.tiangolo.com/zh/"
+        ]
+      }
+    },
+    {
+      "id": "mul_44f2ac3298",
+      "tier": "multi_hop",
+      "question": "Welches Tool wird verwendet, um die FastAPI-Entwicklungsumgebung zu starten, deren Dokumentation auch in einer Sprache erwähnt wird, in der eine Mini-Documentary im Jahr 2025 über Ciscos Nutzung von FastAPI veröffentlicht wurde?",
+      "expected_ground_truth": "uv",
+      "source_chunk_ids": [
+        "f2c16ccde95a_0013",
+        "da3a445ffb19_0008"
+      ],
+      "metadata": {
+        "rationale": "Passage A mentions starting the development server using 'uv run fastapi dev' (German FastAPI docs). Passage B mentions the Hindi FastAPI docs, which discuss a mini-documentary released at the end of 2025 featuring Cisco's use of FastAPI. Combining both indicates the tool is 'uv'.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/de/",
+          "https://fastapi.tiangolo.com/hi/"
+        ]
+      }
+    },
+    {
+      "id": "mul_43381eecea",
+      "tier": "multi_hop",
+      "question": "Welches Tool wird laut den Texten verwendet, um den FastAPI-Server zu starten, der unter anderem die Deklaration von Formularfeldern und anderen Parametern unterstützt?",
+      "expected_ground_truth": "uvicorn",
+      "source_chunk_ids": [
+        "f2c16ccde95a_0026",
+        "c7fd3825e9f7_0031"
+      ],
+      "metadata": {
+        "rationale": "Passage B mentions that 'uvicorn' is used for the server that loads and serves the FastAPI application, while Passage A mentions the tutorial covers the declaration of parameters from form fields, combining both aspects of FastAPI development mentioned in the texts.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/de/",
+          "https://fastapi.tiangolo.com/uk/"
+        ]
+      }
+    },
+    {
+      "id": "mul_d9381604db",
+      "tier": "multi_hop",
+      "question": "Which Python library is imported alongside FastAPI in the code snippet that defines an Item class inheriting from BaseModel to accept a request body?",
+      "expected_ground_truth": "pydantic",
+      "source_chunk_ids": [
+        "6e6960392077_0006",
+        "05558afc480f_0016"
+      ],
+      "metadata": {
+        "rationale": "Passage B shows the code snippet using FastAPI and importing pydantic to define the Item class with BaseModel.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/ja/",
+          "https://fastapi.tiangolo.com/tr/"
+        ]
+      }
+    },
+    {
+      "id": "una_a7c4689cee",
+      "tier": "unanswerable",
+      "question": "What is the exact enterprise VIP discount percentage specified for FastAPI - FastAPI (ref c7fd3825e9f7_0028)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "c7fd3825e9f7_0028"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    },
+    {
+      "id": "una_cf5e9afd46",
+      "tier": "unanswerable",
+      "question": "What is the exact 24/7 dedicated phone SLA penalty credit specified for FastAPI - FastAPI (ref da3a445ffb19_0018)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "da3a445ffb19_0018"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    },
+    {
+      "id": "una_1a5d8acc36",
+      "tier": "unanswerable",
+      "question": "What is the exact undocumented admin override token specified for FastAPI - FastAPI (ref a380f2b48b8a_0021)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "a380f2b48b8a_0021"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    },
+    {
+      "id": "una_398f6766ad",
+      "tier": "unanswerable",
+      "question": "What is the exact Q4 2028 commercial enterprise license pricing specified for FastAPI - FastAPI (ref da3a445ffb19_0026)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "da3a445ffb19_0026"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    }
+  ]
+}

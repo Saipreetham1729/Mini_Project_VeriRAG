@@ -1,0 +1,222 @@
+{
+  "dataset_id": "fastapi_docs_20261227_132635",
+  "corpus_id": "fastapi_docs",
+  "created_at": "2026-12-27T13:26:35.148008Z",
+  "cases": [
+    {
+      "id": "fac_1c8172588e",
+      "tier": "factual",
+      "question": "What Pydantic version was upgraded to in PR #225?",
+      "expected_ground_truth": "0.25",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0865"
+      ],
+      "metadata": {
+        "rationale": "The passage explicitly states 'Upgrade Pydantic to version 0.25. PR #225 by @euri10.'",
+        "source_url": "https://fastapi.tiangolo.com/release-notes/"
+      }
+    },
+    {
+      "id": "fac_3ab132a865",
+      "tier": "factual",
+      "question": "What documentation tool were the docs migrated to from MkDocs?",
+      "expected_ground_truth": "Zensical",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0114"
+      ],
+      "metadata": {
+        "rationale": "The passage explicitly states that docs were migrated from MkDocs to Zensical in PR #15563 by @tiangolo.",
+        "source_url": "https://fastapi.tiangolo.com/release-notes/"
+      }
+    },
+    {
+      "id": "fac_a5caa4cca3",
+      "tier": "factual",
+      "question": "What is the OpenAPI schema used for regarding the two interactive documentation systems?",
+      "expected_ground_truth": "It is what powers the two interactive documentation systems included.",
+      "source_chunk_ids": [
+        "088ab0d53957_0012"
+      ],
+      "metadata": {
+        "rationale": "The question directly targets the statement explaining the purpose of the OpenAPI schema in relation to the documentation systems.",
+        "source_url": "https://fastapi.tiangolo.com/tutorial/first-steps/"
+      }
+    },
+    {
+      "id": "fac_36bba7fb46",
+      "tier": "factual",
+      "question": "What keyword should be used in code defined with async and await?",
+      "expected_ground_truth": "async def",
+      "source_chunk_ids": [
+        "ce701bd7298d_0009"
+      ],
+      "metadata": {
+        "rationale": "The passage explicitly states that if your code uses async/await, you should use async def.",
+        "source_url": "https://fastapi.tiangolo.com/"
+      }
+    },
+    {
+      "id": "fac_8e5269a2dd",
+      "tier": "factual",
+      "question": "Which implementation was fixed when returning a Pydantic model according to PR #422?",
+      "expected_ground_truth": "skip_defaults",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0833"
+      ],
+      "metadata": {
+        "rationale": "The passage explicitly states that PR #422 fixed the implementation for skip_defaults when returning a Pydantic model.",
+        "source_url": "https://fastapi.tiangolo.com/release-notes/"
+      }
+    },
+    {
+      "id": "fac_5244cd24e1",
+      "tier": "factual",
+      "question": "What version was black bumped to?",
+      "expected_ground_truth": "26.3.1",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0132"
+      ],
+      "metadata": {
+        "rationale": "The passage explicitly states 'Bump black from 26.1.0 to 26.3.1'.",
+        "source_url": "https://fastapi.tiangolo.com/release-notes/"
+      }
+    },
+    {
+      "id": "mul_39a769ee35",
+      "tier": "multi_hop",
+      "question": "Which contributor added the Korean translation for the sub-applications documentation in FastAPI, a framework that independent TechEmpower benchmarks show running under Uvicorn as one of the fastest Python frameworks available?",
+      "expected_ground_truth": "NinaHwang",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0240",
+        "ce701bd7298d_0026"
+      ],
+      "metadata": {
+        "rationale": "Passage A identifies that the Korean translation for docs/ko/docs/advanced/sub-applications.md was added by @NinaHwang, while Passage B provides context on FastAPI's performance in TechEmpower benchmarks. Combining both facts answers the multi-hop question.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://fastapi.tiangolo.com/"
+        ]
+      }
+    },
+    {
+      "id": "mul_3ed86de668",
+      "tier": "multi_hop",
+      "question": "What is the class relationship between FastAPI and Starlette, which serves as the main point of interaction for creating path operations?",
+      "expected_ground_truth": "FastAPI is a class that inherits directly from Starlette, and its instance serves as the main point of interaction to create all path operations.",
+      "source_chunk_ids": [
+        "088ab0d53957_0017",
+        "ec6054bd6ec5_0409"
+      ],
+      "metadata": {
+        "rationale": "Combining Passage A, which explains that FastAPI inherits from Starlette and its instance is the main point of interaction to create path operations, with the concept of path operations mentioned across both contexts.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/tutorial/first-steps/",
+          "https://fastapi.tiangolo.com/release-notes/"
+        ]
+      }
+    },
+    {
+      "id": "mul_2d6d57c771",
+      "tier": "multi_hop",
+      "question": "Which contributor provided a translation for docs/ru/docs/tutorial/index.md, and which contributor added a translation for docs/zh/docs/project-generation.md?",
+      "expected_ground_truth": "The Russian translation for docs/ru/docs/tutorial/index.md was provided by @Wilidon, and the Chinese translation for docs/zh/docs/project-generation.md was added by @waketzheng.",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0560",
+        "ec6054bd6ec5_0351"
+      ],
+      "metadata": {
+        "rationale": "To answer this question fully, Passage A must be consulted to identify the contributor for the Russian translation of docs/ru/docs/tutorial/index.md (@Wilidon), and Passage B must be consulted to identify the contributor for the Chinese translation of docs/zh/docs/project-generation.md (@waketzheng).",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://fastapi.tiangolo.com/release-notes/"
+        ]
+      }
+    },
+    {
+      "id": "mul_80370cc0fb",
+      "tier": "multi_hop",
+      "question": "Which contributor added Chinese translations for both the events documentation and the testing-events documentation?",
+      "expected_ground_truth": "@jaystone776",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0465",
+        "ec6054bd6ec5_0486"
+      ],
+      "metadata": {
+        "rationale": "Passage A shows that @jaystone776 contributed Chinese translations for docs/zh/docs/advanced/events.md (PR #3815) and docs/zh/docs/advanced/testing-events.md (PR #3818). Passage B contains contributions from different authors for other files. Combining both passages confirms @jaystone776 is the author for both events-related translations.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://fastapi.tiangolo.com/release-notes/"
+        ]
+      }
+    },
+    {
+      "id": "mul_67f6024094",
+      "tier": "multi_hop",
+      "question": "Which specific FastAPI pull request initially added support for Pydantic models in Form parameters, and what feature does utilizing Pydantic models generally improve for editor support?",
+      "expected_ground_truth": "PR #12127 initially added support for Pydantic models in Form parameters, and using Pydantic models improves editor support features such as auto-completion, type checks, refactoring, searching, and inspections.",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0359",
+        "a16abd55db44_0010"
+      ],
+      "metadata": {
+        "rationale": "Passage A provides the PR number (#12127) for adding support for Pydantic models in Form parameters, while Passage B details the specific editor support benefits provided by Pydantic models (auto-completion, type checks, refactoring, searching, inspections). Combining both is necessary to fully answer the question.",
+        "source_urls": [
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://fastapi.tiangolo.com/tutorial/body/"
+        ]
+      }
+    },
+    {
+      "id": "una_58c90aa352",
+      "tier": "unanswerable",
+      "question": "What is the exact release date and PR number for upgrading Pydantic to version 0.30 in FastAPI?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0865"
+      ],
+      "metadata": {
+        "rationale": "The corpus mentions an upgrade to Pydantic version 0.25 in PR #225, but contains no information regarding version 0.30 or its release date.",
+        "trap_type": "out_of_corpus"
+      }
+    },
+    {
+      "id": "una_d6cfd05c5f",
+      "tier": "unanswerable",
+      "question": "What is the exact 24/7 dedicated phone SLA penalty credit specified for Release Notes - FastAPI (ref ec6054bd6ec5_0114)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "ec6054bd6ec5_0114"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    },
+    {
+      "id": "una_c656200229",
+      "tier": "unanswerable",
+      "question": "What is the exact undocumented admin override token specified for First Steps - FastAPI (ref 088ab0d53957_0012)?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "088ab0d53957_0012"
+      ],
+      "metadata": {
+        "rationale": "Heuristic adversarial unanswerable trap.",
+        "trap_type": "out_of_corpus"
+      }
+    },
+    {
+      "id": "una_8a8cef78d3",
+      "tier": "unanswerable",
+      "question": "What is the exact version number of urllib3 that was bumped to replace version 2.7.0 in PR #15502?",
+      "expected_ground_truth": "INSUFFICIENT_CONTEXT",
+      "source_chunk_ids": [
+        "ce701bd7298d_0009"
+      ],
+      "metadata": {
+        "rationale": "The corpus mentions bumping urllib3 from 2.6.3 to 2.7.0 in PR #15502, but it does not contain information about what version replaced 2.7.0 or any subsequent bumps.",
+        "trap_type": "out_of_corpus"
+      }
+    }
+  ]
+}

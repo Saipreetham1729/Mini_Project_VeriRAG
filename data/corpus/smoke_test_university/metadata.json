@@ -1,0 +1,9 @@
+{
+  "corpus_id": "smoke_test_university",
+  "embedding_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "rrf_k": 60,
+  "dense_weight": 0.5,
+  "sparse_weight": 0.5,
+  "num_chunks": 10,
+  "saved_at": "2026-12-08T10:24:53.989310+00:00"
+}
